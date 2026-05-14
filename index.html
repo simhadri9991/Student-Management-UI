@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Portal | Student Management</title>
+    <link rel="stylesheet" href="students.css">
+    <!-- Google Fonts for a more human feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Student Registry</h1>
+            <p>Manage your campus community with ease.</p>
+        </header>
+        
+        <section class="registration-form">
+            <form id="studentForm">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" autocomplete="off">
+                    <input type="number" id="age" placeholder="Age">
+                    <input type="text" id="course" placeholder="Assigned Course">
+                    <button type="submit" id="addBtn">Enroll Student</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Management</th>
+                    </tr>
+                </thead>
+                <tbody id="studentList">
+                    <!-- JavaScript will populate this or show an empty state -->
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="students.js"></script>
+</body>
+</html>
